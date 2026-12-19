@@ -1,0 +1,38 @@
+{
+  "createTx": "00a1d2046baf02f83c30719113d05659755f951659754b03a3e70394ee202685",
+  "explorer": "https://stellar.expert/explorer/testnet/tx/00a1d2046baf02f83c30719113d05659755f951659754b03a3e70394ee202685",
+  "payer": "GAIHZCYZLSWJPLISQQ7KPP3QMUISF5ZMIK5Z7AU4GNCU47V3GCSJVL7F",
+  "totalXlm": "90.0000000",
+  "expiryAt": 1797654104,
+  "recipients": [
+    {
+      "name": "Ana",
+      "weight": 2,
+      "amountXlm": "45.0000000",
+      "publicKey": "GA4N2TJKYP6ZKPDDA5D2J7DB4DWWOFO574VHYIQYB3OIHBIFKHUQIYF3",
+      "balanceId": "00000000d78333f50d7adbf44d72c07cc2834dc245ab2bab6935a2d142ca2a86533ea656"
+    },
+    {
+      "name": "Budi",
+      "weight": 1,
+      "amountXlm": "22.5000000",
+      "publicKey": "GBYXLYLPFTWIRHFLO75UF4MIGCUYELUFWD4LUP4HQOYQPOWNE6UD637A",
+      "balanceId": "00000000a6c76aa91cf58b18f0c0edc1e8760fe099e65c3398cbaed7242a5fc36894150e"
+    },
+    {
+      "name": "Citra",
+      "weight": 1,
+      "amountXlm": "22.5000000",
+      "publicKey": "GASXYIZYW3IOKWINLOG4VFWCFD4W4UNGUQPAQVEQ3BKOTJM7PVTXBK4L",
+      "balanceId": "0000000010a0bad7afd16fbcf1ce4ad0aaff6f1ad969ebe836d823b8da6cc16876558de8"
+    }
+  ],
+  "claimTx": "e827409fa60aa34c12d37d79b664d6d69e357cf061624537aaec3d8e5ab6a7e1",
+  "claimExplorer": "https://stellar.expert/explorer/testnet/tx/e827409fa60aa34c12d37d79b664d6d69e357cf061624537aaec3d8e5ab6a7e1",
+  "anaBalanceAfterClaim": "10044.9999900",
+  "openAfterClaim": 2,
+  "reclaimTx": "ebea9111a6b72f22150bae4bd4056f53e78ecae1c2dcd88a6554e20e03a6f97f",
+  "reclaimExplorer": "https://stellar.expert/explorer/testnet/tx/ebea9111a6b72f22150bae4bd4056f53e78ecae1c2dcd88a6554e20e03a6f97f",
+  "payerBalanceAfterReclaim": "9954.9999400",
+  "openAfterReclaim": 0
+}

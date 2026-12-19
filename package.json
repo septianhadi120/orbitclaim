@@ -1,0 +1,14 @@
+{
+  "name": "orbitclaim",
+  "version": "1.0.0",
+  "description": "Split one Stellar payment into many claimable balances with claim windows and automatic reclaim.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "^17.5.0"
+  },
+  "license": "MIT"
+}

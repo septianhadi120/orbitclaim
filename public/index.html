@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OrbitClaim — batch payouts on Stellar claimable balances</title>
+<meta name="description" content="Split one Stellar payment into many claimable balances. Recipients claim with a link before expiry; unclaimed money returns to the payer automatically.">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <div class="badge">Stellar testnet · no login · no wallet extension</div>
+  <h1>OrbitClaim</h1>
+  <p class="lede">Split one payment into many <strong>claimable balances</strong>.
+  Each recipient gets a claim link and a deadline. Whatever is not claimed
+  in time, the payer reclaims — enforced by Stellar itself, not by us.</p>
+  <div class="how">
+    <div><span>1</span>Create a batch in one atomic transaction</div>
+    <div><span>2</span>Send each person their claim link</div>
+    <div><span>3</span>Unclaimed funds return after expiry</div>
+  </div>
+</header>
+
+<main>
+  <section class="card" id="create-card">
+    <h2>Create a payout batch</h2>
+    <label>Total to split (testnet XLM)
+      <input id="total" type="number" value="90" min="1" max="500" step="any">
+    </label>
+    <label>Recipients — one per line, optional <code>name, weight</code> (CSV paste works)
+      <textarea id="recipients" rows="4">Ana, 2
+Budi, 1
+Citra, 1</textarea>
+    </label>
+    <div class="row">
+      <label>Claim window (minutes)
+        <input id="expiry" type="number" value="10" min="1" max="43200">
+      </label>
+      <label>Opens after (minutes, 0 = now)
+        <input id="start-delay" type="number" value="0" min="0">
+      </label>
+    </div>
+    <p class="hint" id="preflight"></p>
+    <button id="create">Create batch on testnet</button>
+    <p class="status" id="create-status"></p>
+  </section>
+
+  <section class="card hidden" id="batch-card">
+    <h2>Batch live on testnet</h2>
+    <p id="batch-meta"></p>
+    <div id="claims"></div>
+    <div class="row">
+      <button id="reclaim-all" class="secondary">Reclaim all (payer, after expiry)</button>
+      <button id="refresh" class="secondary">Refresh status from Horizon</button>
+    </div>
+    <p class="status" id="batch-status"></p>
+  </section>
+
+  <section class="card">
+    <h2>Why claimable balances?</h2>
+    <ul>
+      <li><strong>No pre-funded recipient accounts needed to be named</strong> — the balance waits on-ledger until claimed.</li>
+      <li><strong>Expiry is protocol-enforced</strong> — recipient predicate <code>before expiry</code>, payer predicate <code>not before expiry</code>. No escrow contract, no custodian.</li>
+      <li><strong>One atomic transaction</strong> creates the whole batch (up to 100 operations on Stellar; demo caps at 20).</li>
+      <li><strong>Honest cost:</strong> 1 XLM of payer base reserve stays locked per recipient (0.5 XLM × 2 claimants) until each balance is claimed or reclaimed.</li>
+    </ul>
+    <p class="hint">Demo keys are throwaway testnet keypairs generated per batch and kept only in this page session. Never paste a real secret key anywhere — OrbitClaim will never ask for one.</p>
+  </section>
+</main>
+
+<footer>Built for Stellar Hacks: Full Orbit · Testnet only · Open source</footer>
+<script src="/app.js"></script>
+</body>
+</html>
