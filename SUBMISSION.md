@@ -40,7 +40,7 @@ recipient until claim/reclaim — the UI shows that cost up front.
 
 ## Links
 - Live demo: https://orbitclaim.vercel.app
-- Repo: TBD — Septian creates public repo `orbitclaim`, grants Meta Muse AI app access, then Gibran pushes.
+- Repo: https://github.com/septianhadi120/orbitclaim (public, verified 19 Dec 2026)
 - Testnet evidence:
   - Create: https://stellar.expert/explorer/testnet/tx/00a1d2046baf02f83c30719113d05659755f951659754b03a3e70394ee202685
   - Claim: https://stellar.expert/explorer/testnet/tx/e827409fa60aa34c12d37d79b664d6d69e357cf061624537aaec3d8e5ab6a7e1
@@ -52,13 +52,14 @@ recipient until claim/reclaim — the UI shows that cost up front.
 - [x] Runs on Stellar testnet, tx hashes included
 - [x] Clear run instructions (README "How to run" + AGENTS.md), live link
 - [x] Honest about unfinished/mocked parts (README "Honest limits")
-- [ ] Public open-source repo — needs Septian to create `orbitclaim` repo + grant app access
-- [ ] DoraHacks registration/submission — needs Septian login; do not submit before his approval
-- [ ] Re-read full Official Rules in live browser before submit (text fetch of /rules returned 405)
-- [ ] Winner-side verification decision: Didit ID+selfie + W-8BEN within 14 days if win (per rules summaries)
+- [x] Public open-source repo — https://github.com/septianhadi120/orbitclaim, public, MIT
+- [ ] DoraHacks registration/submission — Septian logged in 19 Dec 2026, filling profile; do not submit before his approval
+- [x] Full Official Rules re-read in live browser 19 Dec 2026 (DoraHacks /rules, updated 9 Dec 2026)
+- [ ] Winner-side verification decision: Didit ID+selfie + W-8BEN within 14 days if win (official rules §§7–8)
 
 ## Steps that need Septian
-1. GitHub: create public empty repo named `orbitclaim` (no README/gitignore/license), then add it to the Meta Muse AI GitHub App (https://github.com/apps/meta-muse-ai/installations/new → Only select repositories → tick orbitclaim → Save). Tell Gibran "repo done", Gibran pushes.
-2. DoraHacks: log in / register for Stellar Hacks: Full Orbit at https://dorahacks.io/hackathon/stellar-hacks-full-orbit/detail (account creation is his; Gibran does not create accounts with his data).
-3. Approve final submit after repo link is in and rules re-read live. Target submit by 29 Dec 03:00 WIB (T-24h).
+1. ~~GitHub repo~~ done 19 Dec 2026, code pushed and verified public.
+2. DoraHacks: finish profile, Register, then Submit Build with the copy-paste package (title, description, demo, repo, testnet tx links above).
+3. Approve final submit. Target submit by 29 Dec 03:00 WIB (T-24h); deadline 30 Dec 03:00 WIB.
 4. If win: Didit ID+selfie check + W-8BEN within 14 days, prize paid in XLM — his decision, never claim without him.
+5. After Stellar: Fly Hack-mas (26 Dec–1 Jan, submit before 2 Jan siang WIB) — Septian's queued next hackathon.
